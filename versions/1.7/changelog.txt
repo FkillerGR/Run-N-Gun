@@ -1,1 +1,16 @@
+-Updated mods
+
+-Fixed some spawn point rules
+
+-Added better compatbility checker
+
+-Added Survival overhaul
+
+-Removed tough as nails
+
+-echo shards, shulker shells, prismarine shards,
+prismarine crystals and soul sand have now been added to the radio tower loot pool
+
+-You can now repair exo armor with steelium blocks
+
 
