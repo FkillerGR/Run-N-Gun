@@ -4,6 +4,8 @@
 
 ● Added modpack changelogs mod
 
+● Added inventory shorting mod
+
 ● Added 5 new mini bosses
 
 ● Added a cap on how many total zombies spawn each night
