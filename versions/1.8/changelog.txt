@@ -1,8 +1,8 @@
-● Removed Mutant Monsters
+● Removed Mutant Monsters mod
 
-● Readded NochatReports mod
+● Re-added NochatReports mod
 
-● Added modpack changelogs
+● Added modpack changelogs mod
 
 ● Added 5 new mini bosses
 
