@@ -6,6 +6,8 @@
 
 ● Added inventory shorting mod
 
+● Added cinematic interactions mod
+
 ● Added 5 new mini bosses
 
 ● Added a cap on how many total zombies spawn each night
