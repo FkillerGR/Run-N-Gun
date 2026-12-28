@@ -1,7 +1,7 @@
-Removed Mutant Monsters
-Readded NochatReports mod
-Added modpack changelogs
-Added 5 new mini bosses
-Added a cap on how many total zombies spawn each night
+● Removed Mutant Monsters
+● Readded NochatReports mod
+● Added modpack changelogs
+● Added 5 new mini bosses
+● Added a cap on how many total zombies spawn each night
 
-Couple of other bug fixes
+● Couple of other bug fixes
