@@ -6,6 +6,8 @@
 
 ● Added modpack changelogs mod
 
+● Added sitting mod
+
 ● Added inventory shorting mod
 
 ● Added cinematic interactions mod
