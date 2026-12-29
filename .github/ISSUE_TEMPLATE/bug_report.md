@@ -19,3 +19,7 @@ A clear description of what the bug is.
 ### Expected behavior
 
 What you expected to happen.
+
+### Screenshots or videos
+
+Please include screenshots or videos of the bug. Upload them to [Imgur](https://imgur.com/) and share the link here.
