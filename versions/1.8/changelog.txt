@@ -18,4 +18,4 @@
 
 ● Couple of other bug fixes
 
-Reduced guns spawn rates in chests
+● Reduced guns spawn rates in chests
