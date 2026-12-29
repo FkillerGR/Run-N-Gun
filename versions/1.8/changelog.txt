@@ -1,5 +1,7 @@
 ● Removed Mutant Monsters mod
 
+● Removed Fell's machinegun
+
 ● Re-added NochatReports mod
 
 ● Added modpack changelogs mod
