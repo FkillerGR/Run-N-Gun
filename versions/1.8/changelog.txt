@@ -17,3 +17,5 @@
 ● Added a cap on how many total zombies spawn each night
 
 ● Couple of other bug fixes
+
+Reduced guns spawn rates in chests
