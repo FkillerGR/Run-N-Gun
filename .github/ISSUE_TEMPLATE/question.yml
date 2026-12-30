@@ -1,0 +1,29 @@
+name: Question
+description: Ask a question about the project.
+title: ""
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like to know?
+      description: Enter your question.
+      placeholder: Type your question here.
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried?
+      description: Describe what you have already tried.
+      placeholder: Share relevant steps or solutions you have attempted.
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots-videos
+    attributes:
+      label: Screenshots or videos
+      description: Please include screenshots or videos that help explain your question. Upload them to [Imgur](https://imgur.com/) and share the link here.
+      placeholder: Paste an Imgur link or attach media.
+    validations:
+      required: false

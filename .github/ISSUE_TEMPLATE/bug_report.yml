@@ -1,0 +1,40 @@
+name: Bug report
+description: Report something that is not working.
+title: ""
+labels: [bug]
+body:
+  - type: textarea
+    id: bug-description
+    attributes:
+      label: Describe the bug
+      description: A clear description of what the bug is.
+      placeholder: Describe what happened.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction-steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps needed to reproduce the bug.
+      placeholder: |-
+        1. Go to ...
+        2. Do ...
+        3. See the error
+    validations:
+      required: true
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+      placeholder: Describe the expected behavior.
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots-videos
+    attributes:
+      label: Screenshots or videos
+      description: Please include screenshots or videos of the bug. Upload them to [Imgur](https://imgur.com/) and share the link here.
+      placeholder: Paste an Imgur link or attach media.
+    validations:
+      required: false
