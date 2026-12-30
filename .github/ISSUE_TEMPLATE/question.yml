@@ -11,14 +11,6 @@ body:
     validations:
       required: true
   - type: textarea
-    id: tried
-    attributes:
-      label: What have you tried?
-      description: Describe what you have already tried.
-      placeholder: Share relevant steps or solutions you have attempted.
-    validations:
-      required: false
-  - type: textarea
     id: screenshots-videos
     attributes:
       label: Screenshots or videos
