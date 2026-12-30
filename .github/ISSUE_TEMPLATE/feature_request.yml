@@ -1,6 +1,5 @@
 name: Feature request
 description: Suggest an idea or improvement.
-title: ""
 labels: [enhancement]
 body:
   - type: textarea
