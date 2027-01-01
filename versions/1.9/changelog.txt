@@ -1,1 +1,2 @@
-Switched
+● Switched Xaeros minimap to Ember's Atlas
+● Switched Ftb quest to Ember's Questing
